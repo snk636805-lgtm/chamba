@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Conócenos!</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:25px;
+}
+
+marquee{
+    font-size:2.5rem;
+    color:#ff4d4d;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+.card{
+    background:#1b1b1b;
+    border:1px solid #333;
+    border-radius:15px;
+    padding:25px;
+    margin:25px 0;
+}
+
+.card h2{
+    text-align:center;
+    color:#ff4d4d;
+    margin-bottom:15px;
+}
+
+.presentacion{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    align-items:center;
+}
+
+.texto{
+    line-height:1.8;
+    text-align:justify;
+}
+
+.galeria-series{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.galeria-series img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.gustos{
+    text-align:center;
+}
+
+.gustos p{
+    margin-bottom:25px;
+    line-height:1.7;
+}
+
+.artistas{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.artista{
+    background:#222;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.artista img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.artista h3{
+    padding:12px;
+    color:#ff6666;
+}
+
+.glow{
+    color:#ff6666;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}
+
+@media(max-width:800px){
+    .presentacion{
+        grid-template-columns:1fr;
+    }
+
+    .galeria-series{
+        grid-template-columns:1fr;
+    }
+
+    marquee{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <marquee behavior="alternate">✨ ¡CONÓCENOS! ✨</marquee>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <h2>Sobre Nosotros</h2>
+
+        <div class="presentacion">
+
+            <div class="texto">
+                <p>
+                    Me llamo <span class="glow">Julian Cid Hernández</span> y el segundo compañero mío sobre esta presentación es
+                    <span class="glow">Max Emmanuel Peralta Huerta</span>.
+                </p>
+
+                <br>
+
+                <p>
+                    Ambos tenemos 17 años y adoramos las series, los videojuegos y los gatos.
+                </p>
+
+                <br>
+
+                <p>
+                    Nos gustan series como Dexter y You, además de juegos y series de acción.
+                    Es algo que nos parece muy interesante.
+                </p>
+            </div>
+
+            <div class="galeria-series">
+                <img src="https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2025/04/28/690474f5ec958.jpeg" alt="You">
+                <img src="https://sm.ign.com/ign_es/gallery/d/dexter-res/dexter-resurrection-images_9wj2.jpg" alt="Dexter">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="card gustos">
+
+        <h2>Nuestros Gustos Musicales</h2>
+
+        <p>
+            Amamos el Hip-Hop, Rap y Synth-Pop.
+            Coincidimos en artistas como
+            <span class="glow">Tame Impala</span>,
+            <span class="glow">Childish Gambino</span>,
+            <span class="glow">Tyler, The Creator</span>
+            y <span class="glow">Canserbero</span>.
+        </p>
+
+        <div class="artistas">
+
+            <div class="artista">
+                <img src="https://es.rollingstone.com/wp-content/uploads/2025/07/Llega-una-nueva-era-de-Tame-Impala-con-End-of-Summer.jpg" alt="Tame Impala">
+                <h3>Tame Impala</h3>
+            </div>
+
+            <div class="artista">
+                <img src="https://www.vice.com/wp-content/uploads/sites/2/2025/11/Childish-Gambino-Reveals-He-Suffered-a-Stroke-and-How-It-Made-Him-Cancel-His-Last-Tour.jpg" alt="Childish Gambino">
+                <h3>Childish Gambino</h3>
+            </div>
+
+            <div class="artista">
+                <img src="https://www.nme.com/wp-content/uploads/2020/09/tylerthecreator-2000x1270-1.jpg" alt="Tyler The Creator">
+                <h3>Tyler, The Creator</h3>
+            </div>
+
+            <div class="artista">
+                <img src="https://i.pinimg.com/236x/40/57/f8/4057f8f20ed60004ddfa2e38bf613f16.jpg" alt="Canserbero">
+                <h3>Canserbero</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<hr style="
+        border:0;
+        height:2px;
+        background:#ff4d4d;
+        opacity:0.6;
+        margin:40px 0;
+    ">
+
+    <section class="card">
+
+        <h2>Tabla y Bases</h2>
+
+        <div class="texto">
+
+            <p style="text-align:center;">
+                Aquí dos hipervínculos muy importantes que ayudaron completamente
+                en <span class="glow">CASI TODO</span> el desarrollo del proyecto.
+            </p>
+
+            <br>
+
+            <div style="text-align:center;">
+
+                <p style="margin-bottom:15px;">
+                    <a href="file:///C:/Users/HOME/OneDrive/Escritorio/Proyecto/ayuda.html"
+                       style="color:#ff4d4d; text-decoration:none; font-weight:bold;">
+                         Ayuda y recursos utilizados
+                    </a>
+                </p>
+
+                <p>
+                    <a href="file:///C:/Users/HOME/OneDrive/Escritorio/Proyecto/tabla.html"
+                       style="color:#ff4d4d; text-decoration:none; font-weight:bold;">
+                         Tabla de desempeño
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<footer>
+    ❤️ Una pequeña presentación sobre nosotros y nuestros gustos.
+</footer>
+
+</body>
+</html>
